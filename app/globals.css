@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: theme("fontFamily.sans");
+  background-color: theme("colors.luxury.white");
+  color: theme("colors.luxury.black");
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Smooth scrolling for highlights */
+.highlights-scroll {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.highlights-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Gold accent elements */
+.gold-text {
+  color: theme("colors.luxury.gold");
+}
+
+.gold-border {
+  border-color: theme("colors.luxury.gold");
+}
+
+.gold-bg {
+  background-color: theme("colors.luxury.gold");
+}
+
+/* Luxury shadows */
+.shadow-luxury {
+  box-shadow: 0 8px 32px rgba(212, 175, 55, 0.25);
+}
+
+.shadow-dark {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive text */
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+}
